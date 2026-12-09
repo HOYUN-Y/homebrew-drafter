@@ -1,6 +1,6 @@
 cask "drafter" do
-  version "0.1.12"
-  sha256 "c6cd9ab5ac24463ef733d13a5b73ed3f1351c76994782ebe32a0b895b3f40a77"
+  version "0.1.13"
+  sha256 "cdcf69c8eed2ab7272d1f4b08124f9b27f4fa050168ea56d15ee4defc3d93f08"
 
   url "https://github.com/HOYUN-Y/drafter-releases/releases/download/v#{version}/Drafter-#{version}.dmg"
   name "Drafter"
